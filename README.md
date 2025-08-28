@@ -10,7 +10,7 @@ It provides insights into customer calls, performance trends, and service effici
 - Monitor customer satisfaction
 - Visualize trends for better decision-making
 
-## 🛠 Tools & Technologies
+##  Tools & Technologies
 - **Excel** (primary tool for dashboard creation)
 - Data cleaning, visualization, and formula-based calculations
 
